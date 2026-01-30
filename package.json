@@ -2,7 +2,7 @@
   "name": "vtex-cli-gui",
   "displayName": "VTEX CLI GUI",
   "description": "A powerful graphical interface for VTEX CLI with account management, workspace switching, and integrated terminal",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "gabrielstrieder",
   "author": {
     "name": "Gabriel Strieder Ten Caten",
