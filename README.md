@@ -165,12 +165,20 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📧 Support
 
-- **Issues**: [GitHub Issues](https://github.com/your-username/vtex-cli-gui/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/vtex-cli-gui/discussions)
+- **Issues**: [GitHub Issues](https://github.com/gabrielstc/vtex-cli-gui/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/gabrielstc/vtex-cli-gui/discussions)
+
+## 👨‍💻 Author
+
+**Gabriel Strieder Ten Caten**
+
+- GitHub: [@gabrielstc](https://github.com/gabrielstc)
+- LinkedIn: [Gabriel Strieder Ten Caten](https://www.linkedin.com/in/gabriel-strieder-ten-caten-561590169/)
+- Email: gabrielcc.tc@hotmail.com
 
 ---
 
-**Made with ❤️ by Gabriel Costa** | [Report Bug](https://github.com/your-username/vtex-cli-gui/issues) | [Request Feature](https://github.com/your-username/vtex-cli-gui/issues)
+**Made with ❤️ for the VTEX community** | [Report Bug](https://github.com/gabrielstc/vtex-cli-gui/issues) | [Request Feature](https://github.com/gabrielstc/vtex-cli-gui/issues)
 
 ## Following extension guidelines
 
