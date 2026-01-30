@@ -3,7 +3,7 @@
   "displayName": "vtex-cli-gui",
   "description": "Interface gráfica para VTEX CLI",
   "version": "0.0.1",
-  "publisher": "local",
+  "publisher": "gabrielstrieder",
   "engines": {
     "vscode": "^1.108.1"
   },
