@@ -1,9 +1,34 @@
 {
   "name": "vtex-cli-gui",
-  "displayName": "vtex-cli-gui",
-  "description": "Interface gráfica para VTEX CLI",
+  "displayName": "VTEX CLI GUI",
+  "description": "A powerful graphical interface for VTEX CLI with account management, workspace switching, and integrated terminal",
   "version": "0.0.1",
   "publisher": "gabrielstrieder",
+  "author": {
+    "name": "Gabriel Strieder Ten Caten",
+    "email": "gabrielcc.tc@hotmail.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gabrielstc/vtex-cli-gui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gabrielstc/vtex-cli-gui/issues"
+  },
+  "homepage": "https://github.com/gabrielstc/vtex-cli-gui#readme",
+  "keywords": [
+    "vtex",
+    "vtex-io",
+    "vtex-cli",
+    "gui",
+    "interface",
+    "productivity",
+    "development",
+    "workspace",
+    "account-management"
+  ],
+  "icon": "icon.png",
   "engines": {
     "vscode": "^1.108.1"
   },
